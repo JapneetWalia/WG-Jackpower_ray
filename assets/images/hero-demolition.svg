@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="WG Jackpower Heavy Demolition Shear and Crusher">
+  <defs>
+    <linearGradient id="skyDemo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090C12"/>
+      <stop offset="55%" stop-color="#171E2C"/>
+      <stop offset="100%" stop-color="#291D12"/>
+    </linearGradient>
+    <radialGradient id="demoGlow" cx="72%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#B45309" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#090C12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="45%" stop-color="#E5A00D"/>
+      <stop offset="100%" stop-color="#854D0E"/>
+    </linearGradient>
+    <linearGradient id="steel3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B475C"/>
+      <stop offset="50%" stop-color="#1E2532"/>
+      <stop offset="100%" stop-color="#0D1119"/>
+    </linearGradient>
+    <pattern id="grid3" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#skyDemo)"/>
+  <rect width="1600" height="900" fill="url(#grid3)"/>
+  <rect width="1600" height="900" fill="url(#demoGlow)"/>
+
+  <!-- Urban Concrete Structure Being Dismantled -->
+  <g fill="#161D29" stroke="#2D3748" stroke-width="2">
+    <rect x="740" y="250" width="90" height="520"/>
+    <rect x="830" y="420" width="220" height="48"/>
+    <rect x="830" y="560" width="180" height="44"/>
+    <polygon points="830,420 960,420 920,468 830,468" fill="#253042"/>
+  </g>
+  <!-- Exposed Rebar & Concrete Debris -->
+  <g stroke="#94A3B8" stroke-width="2.5">
+    <line x1="940" y1="432" x2="1010" y2="424"/>
+    <line x1="930" y1="448" x2="995" y2="455"/>
+    <line x1="920" y1="460" x2="980" y2="476"/>
+  </g>
+
+  <!-- Ground Rubble -->
+  <polygon points="0,730 350,695 720,730 1080,685 1600,720 1600,900 0,900" fill="#0B0F17"/>
+
+  <!-- Heavy Hydraulic Demolition Pulverizer / Shear Jaws -->
+  <g transform="translate(960, 220)">
+    <!-- Excavator Arm -->
+    <path d="M 520,180 L 210,160 L 210,232 L 520,270 Z" fill="url(#steel3)" stroke="#64748B" stroke-width="2"/>
+    <rect x="240" y="182" width="240" height="18" rx="4" fill="url(#gold3)"/>
+
+    <!-- 360 Rotator Collar -->
+    <rect x="165" y="146" width="52" height="106" rx="8" fill="#1E293B" stroke="#E5A00D" stroke-width="2.5"/>
+
+    <!-- Heavy Hydraulic Shear / Crusher Body -->
+    <path d="M 165,152 L 50,152 L 10,188 L 10,248 L 165,248 Z" fill="url(#gold3)" stroke="#FEF3C7" stroke-width="1.2"/>
+    <!-- Upper Crusher Jaw -->
+    <path d="M 62,158 L -98,116 L -128,150 L -80,174 L -56,162 L -32,178 L 28,192 Z" fill="url(#steel3)" stroke="#94A3B8" stroke-width="2"/>
+    <!-- Lower Crusher Jaw -->
+    <path d="M 62,242 L -102,276 L -124,242 L -74,224 L -48,236 L -22,218 L 28,208 Z" fill="url(#steel3)" stroke="#94A3B8" stroke-width="2"/>
+    <!-- Alloy Crusher Teeth -->
+    <polygon points="-92,168 -74,184 -58,166" fill="#E5A00D"/>
+    <polygon points="-50,174 -32,190 -16,174" fill="#E5A00D"/>
+    <polygon points="-90,230 -72,214 -56,232" fill="#E5A00D"/>
+    <polygon points="-48,224 -30,208 -14,224" fill="#E5A00D"/>
+    <!-- Pivot Pin -->
+    <circle cx="44" cy="200" r="22" fill="#0F172A" stroke="#F5B727" stroke-width="3.5"/>
+    <circle cx="44" cy="200" r="8" fill="#94A3B8"/>
+  </g>
+
+  <!-- Left Vignette -->
+  <linearGradient id="leftMask3" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#090C12" stop-opacity="0.93"/>
+    <stop offset="50%" stop-color="#090C12" stop-opacity="0.62"/>
+    <stop offset="100%" stop-color="#090C12" stop-opacity="0.06"/>
+  </linearGradient>
+  <rect width="1600" height="900" fill="url(#leftMask3)"/>
+</svg>

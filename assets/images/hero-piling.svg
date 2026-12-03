@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="WG Jackpower Hydraulic Vibrating Pile Driver">
+  <defs>
+    <linearGradient id="skyPiling" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060B14"/>
+      <stop offset="50%" stop-color="#0F1C2E"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <radialGradient id="coastalGlow" cx="72%" cy="42%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#E5A00D" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#060B14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="40%" stop-color="#E5A00D"/>
+      <stop offset="100%" stop-color="#925C03"/>
+    </linearGradient>
+    <linearGradient id="steelP" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="50%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="sheetPile" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="30%" stop-color="#475569"/>
+      <stop offset="60%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <pattern id="grid2" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M 50 0 L 0 0 0 50" fill="none" stroke="rgba(56,189,248,0.045)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#skyPiling)"/>
+  <rect width="1600" height="900" fill="url(#grid2)"/>
+  <rect width="1600" height="900" fill="url(#coastalGlow)"/>
+
+  <!-- Distant Bridge Infrastructure Silhouette -->
+  <g stroke="#1E293B" stroke-width="4" fill="none" opacity="0.65">
+    <line x1="0" y1="560" x2="1600" y2="560"/>
+    <path d="M 520,560 L 580,350 L 640,560"/>
+    <path d="M 1020,560 L 1080,320 L 1140,560"/>
+    <line x1="580" y1="350" x2="430" y2="560" stroke-width="1.5"/>
+    <line x1="580" y1="350" x2="730" y2="560" stroke-width="1.5"/>
+    <line x1="1080" y1="320" x2="900" y2="560" stroke-width="1.5"/>
+    <line x1="1080" y1="320" x2="1280" y2="560" stroke-width="1.5"/>
+  </g>
+
+  <!-- Coastal Foundation & Waterline -->
+  <rect x="0" y="640" width="1600" height="260" fill="#0B1320"/>
+  <path d="M 0,660 Q 400,645 800,662 T 1600,654 L 1600,900 L 0,900 Z" fill="#101B2D"/>
+
+  <!-- Driven Interlocking Steel Sheet Pile Wall -->
+  <g transform="translate(860, 480)">
+    <rect x="-140" y="130" width="38" height="240" fill="url(#sheetPile)" stroke="#334155"/>
+    <rect x="-102" y="122" width="38" height="248" fill="url(#sheetPile)" stroke="#334155"/>
+    <rect x="-64" y="114" width="38" height="256" fill="url(#sheetPile)" stroke="#334155"/>
+    <rect x="-26" y="106" width="38" height="264" fill="url(#sheetPile)" stroke="#334155"/>
+    <!-- Active Pile Being Driven -->
+    <rect x="12" y="-120" width="44" height="490" fill="url(#sheetPile)" stroke="#E5A00D" stroke-width="1.5"/>
+    <!-- Vibration Frequency Rings -->
+    <ellipse cx="34" cy="180" rx="90" ry="18" fill="none" stroke="#E5A00D" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="8 6"/>
+    <ellipse cx="34" cy="180" rx="140" ry="28" fill="none" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="6 10"/>
+  </g>
+
+  <!-- Carrier Boom & Flagship JP-SV85 Vibrating Pile Driver -->
+  <g transform="translate(820, 110)">
+    <!-- Long Reach Boom from Right -->
+    <path d="M 620,490 L 380,95 L 105,65 L 95,120 L 340,148 L 540,520 Z" fill="url(#steelP)" stroke="#475569" stroke-width="2"/>
+    <path d="M 380,108 L 545,380 L 520,396 L 355,124 Z" fill="url(#gold2)" opacity="0.88"/>
+    <!-- Vertical Stick -->
+    <path d="M 118,86 L 62,210 L 102,226 L 154,104 Z" fill="url(#steelP)" stroke="#64748B" stroke-width="2"/>
+
+    <!-- JP-SV85 Vibro Hammer Assembly -->
+    <g transform="translate(22, 185)">
+      <!-- 360 Swivel Turntable Head -->
+      <rect x="16" y="0" width="76" height="36" rx="6" fill="#334155" stroke="#94A3B8" stroke-width="2"/>
+      <rect x="8" y="36" width="92" height="24" rx="4" fill="#0F172A" stroke="#E5A00D" stroke-width="2"/>
+      <!-- Heavy Rubber Shock Absorbers -->
+      <rect x="14" y="60" width="22" height="22" rx="3" fill="#1E293B"/>
+      <rect x="72" y="60" width="22" height="22" rx="3" fill="#1E293B"/>
+      <!-- High-Frequency Eccentric Gearbox (Forged Gold) -->
+      <rect x="0" y="82" width="108" height="122" rx="10" fill="url(#gold2)" stroke="#FEF08A" stroke-width="1.2"/>
+      <rect x="14" y="98" width="80" height="90" rx="6" fill="#0F172A"/>
+      <circle cx="38" cy="143" r="18" fill="none" stroke="#E5A00D" stroke-width="3"/>
+      <circle cx="70" cy="143" r="18" fill="none" stroke="#E5A00D" stroke-width="3"/>
+      <circle cx="38" cy="143" r="6" fill="#F5B727"/>
+      <circle cx="70" cy="143" r="6" fill="#F5B727"/>
+      <!-- Hydraulic Clamping Jaws -->
+      <path d="M 18,204 L 90,204 L 84,256 L 64,256 L 64,226 L 44,226 L 44,256 L 24,256 Z" fill="#334155" stroke="#94A3B8" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- Left Mask for Hero Copy -->
+  <linearGradient id="leftMask2" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#060B14" stop-opacity="0.93"/>
+    <stop offset="50%" stop-color="#060B14" stop-opacity="0.62"/>
+    <stop offset="100%" stop-color="#060B14" stop-opacity="0.06"/>
+  </linearGradient>
+  <rect width="1600" height="900" fill="url(#leftMask2)"/>
+</svg>

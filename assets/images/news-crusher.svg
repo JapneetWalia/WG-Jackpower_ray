@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="WG Jackpower Crusher Bucket ROI in European Rental Fleets">
+  <defs>
+    <linearGradient id="n1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C121D"/>
+      <stop offset="60%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#3B2B10"/>
+    </linearGradient>
+    <linearGradient id="gN1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="100%" stop-color="#B47306"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#n1)"/>
+  <g stroke="rgba(229,160,13,0.12)" stroke-width="1">
+    <line x1="0" y1="150" x2="800" y2="150"/><line x1="0" y1="300" x2="800" y2="300"/><line x1="0" y1="450" x2="800" y2="450"/>
+    <line x1="200" y1="0" x2="200" y2="600"/><line x1="400" y1="0" x2="400" y2="600"/><line x1="600" y1="0" x2="600" y2="600"/>
+  </g>
+  <!-- Stylized Jaw Crusher Bucket & Aggregate Output -->
+  <g transform="translate(200, 95)">
+    <path d="M 60,20 L 340,20 L 390,150 L 320,275 L 80,275 L 10,150 Z" fill="#111827" stroke="#475569" stroke-width="3"/>
+    <path d="M 95,48 L 305,48 L 342,148 L 290,238 L 110,238 L 58,148 Z" fill="url(#gN1)" opacity="0.92"/>
+    <polygon points="120,88 280,88 250,210 150,210" fill="#0F172A"/>
+    <!-- Crushed Aggregate Particles -->
+    <g fill="#E5A00D" opacity="0.8">
+      <polygon points="165,295 190,285 205,310 175,315"/>
+      <polygon points="215,305 245,292 252,320 220,324"/>
+      <polygon points="140,325 162,315 170,336 144,340"/>
+      <polygon points="255,332 280,322 292,344 260,348"/>
+      <polygon points="192,338 222,330 228,354 196,356"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="WG Jackpower Heavy Hydraulic Breaker Excavator">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070A10"/>
+      <stop offset="52%" stop-color="#111827"/>
+      <stop offset="85%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#2D2212"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="76%" cy="54%" r="48%">
+      <stop offset="0%" stop-color="#F5B727" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#E5A00D" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#070A10" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="steelDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2C3545"/>
+      <stop offset="50%" stop-color="#19202C"/>
+      <stop offset="100%" stop-color="#0E131B"/>
+    </linearGradient>
+    <linearGradient id="steelLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#64748B"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="goldForged" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="35%" stop-color="#E5A00D"/>
+      <stop offset="80%" stop-color="#B47306"/>
+      <stop offset="100%" stop-color="#784904"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="40%" stop-color="#F8FAFC"/>
+      <stop offset="70%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="quarry" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A212E"/>
+      <stop offset="100%" stop-color="#070A0F"/>
+    </linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="rgba(255,255,255,0.035)" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Sky & Industrial Atmosphere -->
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <rect width="1600" height="900" fill="url(#amberGlow)"/>
+
+  <!-- Distant Quarry Ridges -->
+  <polygon points="0,610 180,535 390,565 620,470 860,515 1130,420 1390,465 1600,390 1600,900 0,900" fill="#0D131D" opacity="0.88"/>
+  <polygon points="0,680 280,620 550,655 830,580 1120,625 1420,565 1600,590 1600,900 0,900" fill="url(#quarry)"/>
+
+  <!-- Quarry Rock Bench & Fractured Stone -->
+  <polygon points="640,735 760,690 920,705 1030,745 1090,835 610,835" fill="#1F2937" stroke="#334155" stroke-width="1.5"/>
+  <polygon points="695,720 770,694 840,730 740,750" fill="#2A3446"/>
+  <polygon points="840,730 920,705 975,748 875,770" fill="#151C28"/>
+
+  <!-- Precision Telemetry Blueprint Arcs -->
+  <g stroke="#E5A00D" stroke-opacity="0.18" fill="none">
+    <circle cx="980" cy="470" r="310" stroke-dasharray="6 10"/>
+    <circle cx="980" cy="470" r="220" stroke-dasharray="2 8"/>
+    <line x1="650" y1="705" x2="1120" y2="705" stroke-dasharray="4 6"/>
+  </g>
+
+  <!-- Heavy Excavator Silhouette + Detailed Boom & Forged-Gold Hydraulic Breaker -->
+  <g transform="translate(880, 140)">
+    <!-- Track Undercarriage -->
+    <rect x="275" y="490" width="320" height="82" rx="41" fill="#0B0F17" stroke="#334155" stroke-width="3"/>
+    <rect x="295" y="504" width="280" height="54" rx="27" fill="#161E2E" stroke="#475569" stroke-width="2"/>
+    <circle cx="325" cy="531" r="22" fill="url(#steelDark)" stroke="#64748B" stroke-width="2"/>
+    <circle cx="545" cy="531" r="22" fill="url(#steelDark)" stroke="#64748B" stroke-width="2"/>
+    <circle cx="380" cy="531" r="13" fill="#273244"/>
+    <circle cx="435" cy="531" r="13" fill="#273244"/>
+    <circle cx="490" cy="531" r="13" fill="#273244"/>
+    <!-- Track Grousers -->
+    <g fill="#334155">
+      <rect x="305" y="484" width="16" height="8" rx="2"/><rect x="335" y="484" width="16" height="8" rx="2"/>
+      <rect x="365" y="484" width="16" height="8" rx="2"/><rect x="395" y="484" width="16" height="8" rx="2"/>
+      <rect x="425" y="484" width="16" height="8" rx="2"/><rect x="455" y="484" width="16" height="8" rx="2"/>
+      <rect x="485" y="484" width="16" height="8" rx="2"/><rect x="515" y="484" width="16" height="8" rx="2"/>
+      <rect x="545" y="484" width="16" height="8" rx="2"/>
+    </g>
+
+    <!-- Upper Turret House -->
+    <path d="M 290,468 L 290,340 Q 290,315 318,315 L 445,315 L 485,345 L 595,345 Q 620,345 620,372 L 620,468 Z" fill="url(#steelDark)" stroke="#475569" stroke-width="2"/>
+    <!-- Forged Gold Counterweight Accent -->
+    <path d="M 480,355 L 610,355 L 610,418 L 460,418 Z" fill="url(#goldForged)"/>
+    <rect x="478" y="426" width="122" height="12" rx="3" fill="#0F172A"/>
+    <!-- Cab Window -->
+    <polygon points="312,332 418,332 432,420 312,420" fill="#1E293B" stroke="#64748B" stroke-width="2"/>
+    <polygon points="318,338 380,338 360,414 318,414" fill="#38BDF8" opacity="0.14"/>
+    <!-- Exhaust Stack & LED Work Lights -->
+    <rect x="550" y="295" width="12" height="50" rx="4" fill="#334155"/>
+    <circle cx="304" cy="342" r="6" fill="#FDE68A" filter="url(#glow)"/>
+
+    <!-- Main Articulated Boom -->
+    <path d="M 338,405 L 188,168 Q 165,135 128,150 L 38,208 L 62,258 L 148,215 L 285,432 Z" fill="url(#steelDark)" stroke="#64748B" stroke-width="2"/>
+    <path d="M 184,180 L 290,346 L 270,360 L 166,194 Z" fill="url(#goldForged)" opacity="0.92"/>
+    <!-- Boom Hydraulic Cylinder -->
+    <line x1="322" y1="362" x2="215" y2="232" stroke="#1E293B" stroke-width="20" stroke-linecap="round"/>
+    <line x1="252" y1="276" x2="200" y2="212" stroke="url(#chrome)" stroke-width="11" stroke-linecap="round"/>
+
+    <!-- Dipper Arm (Stick) -->
+    <path d="M 58,214 L -32,370 L -8,386 L 94,242 Z" fill="url(#steelDark)" stroke="#64748B" stroke-width="2"/>
+    <!-- Stick Cylinder -->
+    <line x1="158" y1="155" x2="45" y2="205" stroke="#1E293B" stroke-width="16" stroke-linecap="round"/>
+    <line x1="92" y1="184" x2="36" y2="210" stroke="url(#chrome)" stroke-width="9" stroke-linecap="round"/>
+    <!-- Hydraulic Hoses -->
+    <path d="M 142,190 C 90,175 40,220 12,300" fill="none" stroke="#0B0F17" stroke-width="6"/>
+    <path d="M 148,198 C 98,186 50,228 22,308" fill="none" stroke="#E5A00D" stroke-width="3" opacity="0.8"/>
+
+    <!-- WG JACKPOWER Flagship Box-Silenced Hydraulic Breaker -->
+    <g transform="translate(-52, 342) rotate(12)">
+      <!-- Top Mounting Bracket -->
+      <rect x="6" y="0" width="76" height="44" rx="6" fill="url(#steelLight)" stroke="#94A3B8" stroke-width="2"/>
+      <circle cx="24" cy="18" r="8" fill="#0F172A" stroke="#F5B727" stroke-width="2"/>
+      <circle cx="64" cy="18" r="8" fill="#0F172A" stroke="#F5B727" stroke-width="2"/>
+      <!-- Silenced Breaker Housing -->
+      <rect x="0" y="42" width="88" height="176" rx="8" fill="url(#goldForged)" stroke="#FEF3C7" stroke-width="1.2"/>
+      <!-- Obsidian Structural Side Plates -->
+      <rect x="12" y="54" width="64" height="150" rx="4" fill="url(#steelDark)"/>
+      <!-- Gold Ventilation & Reinforcement Ribs -->
+      <rect x="20" y="70" width="48" height="12" rx="2" fill="url(#goldForged)"/>
+      <rect x="20" y="92" width="48" height="12" rx="2" fill="url(#goldForged)"/>
+      <rect x="20" y="162" width="48" height="28" rx="3" fill="#0F172A" stroke="#E5A00D" stroke-width="1.5"/>
+      <!-- Lower Chuck & Forged Chisel -->
+      <rect x="18" y="218" width="52" height="24" rx="4" fill="#334155"/>
+      <polygon points="33,242 55,242 52,315 44,332 36,315" fill="url(#chrome)" stroke="#64748B" stroke-width="1"/>
+    </g>
+
+    <!-- Impact Spark & Energy Flash at Chisel Tip -->
+    <g transform="translate(-80, 675)" filter="url(#glow)">
+      <circle cx="0" cy="0" r="18" fill="#FEF08A" opacity="0.9"/>
+      <circle cx="0" cy="0" r="38" fill="#F59E0B" opacity="0.35"/>
+      <line x1="-55" y1="-22" x2="55" y2="18" stroke="#FDE68A" stroke-width="2.5"/>
+      <line x1="-40" y1="24" x2="48" y2="-32" stroke="#F59E0B" stroke-width="2"/>
+      <line x1="-18" y1="-48" x2="26" y2="34" stroke="#FEF3C7" stroke-width="2"/>
+      <circle cx="-48" cy="-34" r="3" fill="#FDE68A"/>
+      <circle cx="42" cy="-42" r="2.5" fill="#F5B727"/>
+      <circle cx="62" cy="-12" r="2.5" fill="#FEF08A"/>
+      <circle cx="-64" cy="4" r="2" fill="#F59E0B"/>
+    </g>
+  </g>
+
+  <!-- Left Dark Vignette for Crisp Typography Contrast -->
+  <linearGradient id="leftMask" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#070A10" stop-opacity="0.92"/>
+    <stop offset="48%" stop-color="#070A10" stop-opacity="0.62"/>
+    <stop offset="100%" stop-color="#070A10" stop-opacity="0.05"/>
+  </linearGradient>
+  <rect width="1600" height="900" fill="url(#leftMask)"/>
+</svg>

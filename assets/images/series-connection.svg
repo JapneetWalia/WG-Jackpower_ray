@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-label="WG Jackpower Connection Series - Hydraulic Double-Lock Quick Hitch">
+  <defs>
+    <radialGradient id="bgC" cx="50%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#ECEFF5"/>
+    </radialGradient>
+    <linearGradient id="goldC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="45%" stop-color="#E5A00D"/>
+      <stop offset="100%" stop-color="#925C03"/>
+    </linearGradient>
+    <linearGradient id="steelC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B475C"/>
+      <stop offset="50%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="chromeC" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <radialGradient id="shC" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bgC)"/>
+  <g stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 6" opacity="0.65">
+    <line x1="300" y1="24" x2="300" y2="426"/>
+    <line x1="40" y1="225" x2="560" y2="225"/>
+  </g>
+  <ellipse cx="300" cy="368" rx="170" ry="20" fill="url(#shC)"/>
+
+  <!-- Heavy Hydraulic Double-Lock Tilting Quick Hitch -->
+  <g transform="translate(120, 96)">
+    <!-- Back Side Cheek Plate (Depth) -->
+    <path d="M 75,30 L 315,30 Q 345,30 355,65 L 368,170 Q 370,210 328,225 L 70,225 Q 35,225 32,188 L 42,68 Q 45,30 75,30 Z" fill="#1E293B"/>
+
+    <!-- Internal Twin Hydraulic Locking Cylinder & Safety Hook -->
+    <rect x="115" y="135" width="160" height="36" rx="10" fill="url(#chromeC)" stroke="#475569" stroke-width="2"/>
+    <path d="M 65,170 L 125,170 L 118,242 Q 80,256 48,226 Z" fill="#0F172A" stroke="#E5A00D" stroke-width="2.5"/>
+    <path d="M 248,170 L 315,170 L 325,226 Q 288,256 254,238 Z" fill="#0F172A" stroke="#E5A00D" stroke-width="2.5"/>
+
+    <!-- Tilting Actuator Cylinders (Top) -->
+    <rect x="122" y="12" width="142" height="34" rx="16" fill="url(#steelC)" stroke="#64748B" stroke-width="2"/>
+    <circle cx="138" cy="29" r="9" fill="#E5A00D"/>
+    <circle cx="248" cy="29" r="9" fill="#E5A00D"/>
+
+    <!-- Foreground Forged-Gold Main Cheek Plate -->
+    <path d="M 48,54 L 298,54 Q 328,54 338,88 L 348,194 Q 348,236 302,248 L 245,248 L 245,204 L 118,204 L 118,248 L 58,248 Q 16,242 16,200 L 24,88 Q 26,54 48,54 Z" fill="url(#goldC)" stroke="#854D0E" stroke-width="2"/>
+
+    <!-- Recessed Obsidian Structural Ribbing -->
+    <path d="M 68,84 L 280,84 L 292,178 L 62,178 Z" fill="url(#steelC)" stroke="#0F172A" stroke-width="2"/>
+
+    <!-- Machined Excavator Carrier Pin Bosses -->
+    <circle cx="110" cy="118" r="26" fill="#0F172A" stroke="#F8FAFC" stroke-width="5"/>
+    <circle cx="110" cy="118" r="14" fill="#CBD5E1"/>
+    <circle cx="246" cy="118" r="26" fill="#0F172A" stroke="#F8FAFC" stroke-width="5"/>
+    <circle cx="246" cy="118" r="14" fill="#CBD5E1"/>
+
+    <!-- Safety Front Lock Indicator -->
+    <rect x="148" y="152" width="60" height="14" rx="4" fill="#E5A00D"/>
+  </g>
+</svg>

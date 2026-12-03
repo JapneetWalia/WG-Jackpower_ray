@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Products Catalog (28 Categories) — WG Jackpower</title>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <span class="eyebrow">WG Jackpower Attachment Catalog</span>
+        <h1>Precision Hydraulic Attachments</h1>
+        <p>Filter across all 28 equipment categories, 6 core engineering series, or host carrier type—backed by CE, TÜV Rheinland, and ISO 9001 certification.</p>
+      </div>
+    </section>
+
+    <div class="breadcrumb-bar">
+      <div class="container">
+        <div class="breadcrumb-list">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span class="breadcrumb-current">Products</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="catalog-section">
+      <div class="container">
+        <div class="catalog-layout">
+          <!-- Left Expandable 28-Category Accordion Sidebar -->
+          <aside class="catalog-sidebar" aria-label="Product Category Taxonomy">
+            <div class="sidebar-head">
+              <h2>Product Category</h2>
+              <span class="mono" style="font-size:0.74rem;color:var(--gold-bright);">28 GROUPS</span>
+            </div>
+            <div class="cat-accordion" id="categoryAccordion"></div>
+          </aside>
+
+          <!-- Right Main Catalog Grid -->
+          <div>
+            <div class="catalog-toolbar">
+              <div class="filter-pills">
+                <button type="button" class="filter-pill active" data-filter-type="all" data-filter-val="all">All</button>
+                <button type="button" class="filter-pill" data-filter-type="machine" data-filter-val="excavator">Excavator</button>
+                <button type="button" class="filter-pill" data-filter-type="machine" data-filter-val="skid-steer">Skid Steer</button>
+                <button type="button" class="filter-pill" data-filter-type="series" data-filter-val="hole-forming">Hole Forming</button>
+                <button type="button" class="filter-pill" data-filter-type="series" data-filter-val="connection">Quick Hitch</button>
+                <button type="button" class="filter-pill" data-filter-type="series" data-filter-val="demolition">Demolition</button>
+                <button type="button" class="filter-pill" data-filter-type="series" data-filter-val="grab">Grapples</button>
+              </div>
+              <div class="search-box">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="text" id="catalogSearch" placeholder="Search model (e.g. JP-SV85, Breaker)..."/>
+              </div>
+            </div>
+
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;flex-wrap:wrap;gap:10px;">
+              <h2 id="catalogHeading" style="font-family:var(--font-display);font-size:1.85rem;text-transform:uppercase;margin:0;">All WG Jackpower Products</h2>
+              <button type="button" class="btn btn-outline-gold btn-sm" data-open-modal="hitchModal">Check Carrier Pin Database</button>
+            </div>
+
+            <div class="products-grid" id="catalogProductsGrid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

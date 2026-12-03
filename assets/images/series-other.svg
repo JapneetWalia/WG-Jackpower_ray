@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-label="WG Jackpower Specialty Attachments - Hydraulic Twin-Drum Rock Cutter">
+  <defs>
+    <radialGradient id="bgO" cx="50%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#ECEFF5"/>
+    </radialGradient>
+    <linearGradient id="goldO" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="45%" stop-color="#E5A00D"/>
+      <stop offset="100%" stop-color="#925C03"/>
+    </linearGradient>
+    <linearGradient id="steelO" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="50%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <radialGradient id="shO" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bgO)"/>
+  <g stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 6" opacity="0.65">
+    <line x1="300" y1="24" x2="300" y2="426"/>
+    <line x1="40" y1="225" x2="560" y2="225"/>
+  </g>
+  <ellipse cx="300" cy="378" rx="180" ry="18" fill="url(#shO)"/>
+
+  <!-- Top Bracket -->
+  <g transform="translate(226, 44)">
+    <path d="M 16,0 L 132,0 L 146,56 L 2,56 Z" fill="url(#steelO)" stroke="#0F172A" stroke-width="2"/>
+    <circle cx="42" cy="28" r="11" fill="#E2E8F0" stroke="#E5A00D" stroke-width="3"/>
+    <circle cx="106" cy="28" r="11" fill="#E2E8F0" stroke="#E5A00D" stroke-width="3"/>
+  </g>
+
+  <!-- Central High-Torque Hydraulic Gearbox (Forged Gold) -->
+  <path d="M 244,100 L 356,100 L 372,188 L 352,272 L 248,272 L 228,188 Z" fill="url(#goldO)" stroke="#854D0E" stroke-width="2"/>
+  <rect x="260" y="120" width="80" height="128" rx="8" fill="url(#steelO)"/>
+  <rect x="274" y="140" width="52" height="16" rx="3" fill="#E5A00D"/>
+  <circle cx="300" cy="206" r="22" fill="#0F172A" stroke="#E5A00D" stroke-width="3"/>
+
+  <!-- Left Rotary Cutter Drum + Tungsten Picks -->
+  <g transform="translate(118, 224)">
+    <rect x="0" y="0" width="128" height="128" rx="22" fill="url(#steelO)" stroke="#475569" stroke-width="2"/>
+    <line x1="0" y1="42" x2="128" y2="42" stroke="#475569" stroke-width="2"/>
+    <line x1="0" y1="86" x2="128" y2="86" stroke="#475569" stroke-width="2"/>
+    <!-- Picks -->
+    <g fill="url(#goldO)">
+      <polygon points="18,-14 34,-14 26,4"/>
+      <polygon points="58,-14 74,-14 66,4"/>
+      <polygon points="96,-14 112,-14 104,4"/>
+      <polygon points="18,142 34,142 26,124"/>
+      <polygon points="58,142 74,142 66,124"/>
+      <polygon points="96,142 112,142 104,124"/>
+      <polygon points="-14,22 -14,38 4,30"/>
+      <polygon points="-14,62 -14,78 4,70"/>
+      <polygon points="-14,98 -14,114 4,106"/>
+    </g>
+  </g>
+
+  <!-- Right Rotary Cutter Drum + Tungsten Picks -->
+  <g transform="translate(354, 224)">
+    <rect x="0" y="0" width="128" height="128" rx="22" fill="url(#steelO)" stroke="#475569" stroke-width="2"/>
+    <line x1="0" y1="42" x2="128" y2="42" stroke="#475569" stroke-width="2"/>
+    <line x1="0" y1="86" x2="128" y2="86" stroke="#475569" stroke-width="2"/>
+    <g fill="url(#goldO)">
+      <polygon points="18,-14 34,-14 26,4"/>
+      <polygon points="58,-14 74,-14 66,4"/>
+      <polygon points="96,-14 112,-14 104,4"/>
+      <polygon points="18,142 34,142 26,124"/>
+      <polygon points="58,142 74,142 66,124"/>
+      <polygon points="96,142 112,142 104,124"/>
+      <polygon points="142,22 142,38 124,30"/>
+      <polygon points="142,62 142,78 124,70"/>
+      <polygon points="142,98 142,114 124,106"/>
+    </g>
+  </g>
+</svg>
